@@ -1,0 +1,77 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Ensures proper centering */
+    align-items: center;
+}
+
+.container {
+    flex: 1; /* Allows the container to expand and push the footer down */
+    margin-bottom: 2rem; /* Adds space to prevent overlap */
+}
+
+/* Ensure the footer sticks to the bottom */
+.footer {
+    width: 100%;
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+}
+.btn-primary {
+    background: linear-gradient(90deg, #ff5722, #ff9800);
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.4s ease-in-out;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(90deg, #ff9800, #ff5722);
+    transform: scale(1.05);
+    box-shadow: 0px 4px 15px rgba(255, 87, 34, 0.5);
+}
+.form-control {
+    border: 2px solid #007bff;
+    border-radius: 8px;
+    padding: 10px;
+    transition: all 0.3s ease-in-out;
+    background: rgba(255, 255, 255, 0.9);
+    color: #333;
+}
+
+.form-control:focus {
+    border-color: #ff5722;
+    box-shadow: 0px 0px 8px rgba(255, 87, 34, 0.5);
+    background: rgba(255, 255, 255, 1);
+    color: #000;
+}
+.card {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    animation: fadeIn 1.2s ease-in-out;
+}
+@media (max-width: 768px) {
+    .container {
+        margin-bottom: 4rem; /* Adds more space for footer */
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    .btn-primary {
+        font-size: 14px;
+        padding: 10px;
+    }
+}

@@ -1,0 +1,338 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "janhavikhandalkar2002@gmail.com",
+      "password": "password123",
+      "firstName": "Janhavi",
+      "lastName": "Khandalkar",
+      "location": "Maharashtra",
+      "mobileNumber": "1234567890"
+    },
+    {
+      "id": 2,
+      "email": "janhavimkhandalkar@gmail.com",
+      "password": "password456",
+      "firstName": "Janhavi",
+      "lastName": "Mohankhandalkar",
+      "location": "Nagpur",
+      "mobileNumber": "0987654321"
+    },
+    {
+      "email": "soumyamoharana397@gmail.com",
+      "password": "123456",
+      "firstName": "Soumyaranjan",
+      "lastName": "Maharana",
+      "location": "Bangalore, Karnataka",
+      "mobileNumber": "8455019099",
+      "id": 3
+    },
+    {
+      "email": "soumyaranjan7565@gmail.com",
+      "password": "6371622",
+      "firstName": "Soumyaranjan",
+      "lastName": "Maharana",
+      "location": "Bangalore North  ",
+      "mobileNumber": "8455019099",
+      "id": 4
+    },
+    {
+      "email": "Soumya@gmail.com",
+      "password": "soumya123",
+      "firstName": "soumya",
+      "lastName": "Ranjan",
+      "location": "Bangalore North ",
+      "mobileNumber": "1234567891",
+      "id": 5
+    },
+    {
+      "email": "soumya@gmail.com",
+      "password": "123456",
+      "firstName": "Soumyaranjan",
+      "lastName": "Maharana",
+      "location": "Bangalore North  ",
+      "countryCode": "+91",
+      "mobileNumber": "+918455019099",
+      "id": 6
+    },
+    {
+      "email": "gyanaranjanmoharana210@gmail.com",
+      "password": "Dipuna@123",
+      "firstName": "GyanaRanjan",
+      "lastName": "Maharana",
+      "location": "Odisha",
+      "countryCode": "+91",
+      "mobileNumber": "+916371622731",
+      "id": 7
+    },
+    {
+      "email": "sr3780272@gmail.com",
+      "password": "Soumya@1234",
+      "firstName": "Ranjna",
+      "lastName": "nssssssssc",
+      "location": "Bangalore, Karnataka",
+      "countryCode": "+91",
+      "mobileNumber": "+911234567892",
+      "id": 8
+    },
+    {
+      "email": "soumyamoharana397@gmail.com",
+      "password": "Soumya@1234",
+      "firstName": "Soumya@1234",
+      "lastName": "Maharana",
+      "location": "Bangalore, Karnataka",
+      "countryCode": "+91",
+      "mobileNumber": "+916371622731",
+      "id": 9
+    },
+    {
+      "email": "soumyamoharana397@gmail.com",
+      "password": "Soumya@1234",
+      "firstName": "Soumya@1234",
+      "lastName": "Maharana",
+      "location": "Bangalore, Karnataka",
+      "countryCode": "+91",
+      "mobileNumber": "+916371622731",
+      "id": 10
+    },
+    {
+      "email": "soumyamoharana397@gmail.com",
+      "password": "Soumya@1234",
+      "firstName": "SoumyaRanjan",
+      "lastName": "Maharana",
+      "location": "Bangalore, Karnataka",
+      "countryCode": "+91",
+      "mobileNumber": "+918455019099",
+      "id": 11
+    },
+    {
+      "email": "soumyamoharana397@gmail.com",
+      "password": "Soumya@1234",
+      "firstName": "Soumya",
+      "lastName": "Ranjan",
+      "location": "Bangalore North  ",
+      "countryCode": "+91",
+      "mobileNumber": "+918455019099",
+      "id": 12
+    },
+    {
+      "email": "soumyamoharana397@gmail.com",
+      "password": "Soumya@123",
+      "firstName": "Soumya@1234",
+      "lastName": "Maharana",
+      "location": "Bangalore North",
+      "countryCode": "+91",
+      "mobileNumber": "+918455019099",
+      "id": 13
+    },
+    {
+      "email": "soumyamoharana397@gmail.com",
+      "password": "Soumya@1234",
+      "firstName": "Soumya",
+      "lastName": "Maharana",
+      "location": "Bangalore North  ",
+      "countryCode": "+91",
+      "mobileNumber": "+918455019099",
+      "id": 14
+    },
+    {
+      "email": "soumyamoharana397@gmail.com",
+      "password": "Soumya@1234",
+      "firstName": "Soumya",
+      "lastName": "Ranjan",
+      "location": "Bangalore North  ",
+      "countryCode": "+91",
+      "mobileNumber": "+918455019099",
+      "id": 16
+    },
+    {
+      "email": "soumyamoharana397@gmail.com",
+      "password": "Soumya@1234",
+      "firstName": "Soumya@1234",
+      "lastName": "Applicable",
+      "location": "Bangalore North",
+      "countryCode": "+91",
+      "mobileNumber": "+916371622731",
+      "id": 17
+    },
+    {
+      "email": "soumyamoharana397@gmail.com",
+      "password": "Soumya@1234",
+      "firstName": "Soumya@1234",
+      "lastName": "Applicable",
+      "location": "Bangalore North",
+      "countryCode": "+91",
+      "mobileNumber": "+916371622731",
+      "id": 18
+    },
+    {
+      "email": "s97378187@gmail.com",
+      "password": "123456",
+      "firstName": "Soumya",
+      "lastName": "Maharana",
+      "location": "Bangalore North",
+      "countryCode": "+91",
+      "mobileNumber": "+918455019099",
+      "id": 19
+    },
+    {
+      "email": "gyanaranjanmoharana82@gmail.com",
+      "password": "Soumya@1234",
+      "firstName": "Ranjna",
+      "lastName": "nssssssssc",
+      "location": "Bangalore, Karnataka",
+      "countryCode": "+91",
+      "mobileNumber": "+918455019099",
+      "id": 20
+    }
+  ],
+  "products": [
+    {
+      "id": 1742409796135,
+      "name": "Ebook Reader",
+      "description": "Online book reader",
+      "manufacturer": "Kindle",
+      "price": 133,
+      "quantity": 2,
+      "imageUrl": "https://images.unsplash.com/photo-1623751370867-159020187c16?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fGVib29rJTIwcmVhZGVyfGVufDB8fDB8fHww"
+    },
+    {
+      "name": "Headphones",
+      "description": "Apple wireless headphones",
+      "manufacturer": "Apple",
+      "price": 100,
+      "quantity": 2,
+      "imageUrl": "https://plus.unsplash.com/premium_photo-1679513691641-9aedddc94f96?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8aGVhZHBob25lfGVufDB8fDB8fHww",
+      "id": 1742448348219,
+      "category": "Audio"
+    },
+    {
+      "name": "Smartphone",
+      "description": "Latest Android smartphone",
+      "manufacturer": "Samsung",
+      "price": 799,
+      "quantity": 5,
+      "imageUrl": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9",
+      "id": 1742456789012,
+      "category": "Mobile"
+    },
+    {
+      "name": "Laptop",
+      "description": "Powerful laptop for work and play",
+      "manufacturer": "Dell",
+      "price": 1200,
+      "quantity": 3,
+      "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+      "id": 1742467890123,
+      "category": "Computers"
+    },
+    {
+      "name": "Gaming Console",
+      "description": "Next-gen gaming console",
+      "manufacturer": "Sony",
+      "price": 499,
+      "quantity": 4,
+      "imageUrl": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8Z2FtaW5nJTIwY29uc29sZXxlbnwwfHwwfHx8MA%3D%3D",
+      "id": 1742478901234,
+      "category": "Gaming"
+    },
+    {
+      "name": "Smartwatch",
+      "description": "Wearable tech with fitness tracking",
+      "manufacturer": "Apple",
+      "price": 299,
+      "quantity": 6,
+      "imageUrl": "https://plus.unsplash.com/premium_photo-1712848344597-27b66945f09d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fHNtYXJ0JTIwd2F0Y2glMjBhcHBsZXxlbnwwfHwwfHx8MA%3D%3D",
+      "id": 1742489012345,
+      "category": "Wearables"
+    },
+    {
+      "name": "Bluetooth Speaker",
+      "description": "Portable Bluetooth speaker",
+      "manufacturer": "JBL",
+      "price": 150,
+      "quantity": 7,
+      "imageUrl": "https://images.unsplash.com/photo-1589003077984-894e133dabab?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Ymx1ZXRvb3RoJTIwc3BlYWtlcnxlbnwwfHwwfHx8MA%3D%3D",
+      "id": 1742490123456,
+      "category": "Audio"
+    },
+    {
+      "name": "Tablet",
+      "description": "Lightweight tablet for work and play",
+      "manufacturer": "Apple",
+      "price": 599,
+      "quantity": 3,
+      "imageUrl": "https://plus.unsplash.com/premium_photo-1673968280693-9e37f4ae252a?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDF8fHRhYmxldHxlbnwwfHwwfHx8MA%3D%3D",
+      "id": 1742501234567,
+      "category": "Computers"
+    },
+    {
+      "name": "Mechanical Keyboard",
+      "description": "High-quality mechanical keyboard",
+      "manufacturer": "Logitech",
+      "price": 120,
+      "quantity": 4,
+      "imageUrl": "https://images.unsplash.com/photo-1558050032-160f36233a07?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8bWVjaGFuaWNhbCUyMGtleWJvYXJkfGVufDB8fDB8fHww",
+      "id": 1742512345678,
+      "category": "Accessories"
+    },
+    {
+      "name": "Wireless Mouse",
+      "description": "Ergonomic wireless mouse",
+      "manufacturer": "Logitech",
+      "price": 80,
+      "quantity": 10,
+      "imageUrl": "https://images.unsplash.com/photo-1586349906319-48d20e9d17e5?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8d2lyZWxlc3MlMjBtb3VzZXxlbnwwfHwwfHx8MA%3D%3D",
+      "id": 1742523456789,
+      "category": "Accessories"
+    },
+    {
+      "name": "Camera",
+      "description": "Professional DSLR camera",
+      "manufacturer": "Canon",
+      "price": 1500,
+      "quantity": 2,
+      "imageUrl": "https://plus.unsplash.com/premium_photo-1663134149019-284682ece04c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Y2FtZXJhfGVufDB8fDB8fHww",
+      "id": 1742534567890,
+      "category": "Photography"
+    },
+    {
+      "name": "Monitor",
+      "description": "4K Ultra HD monitor",
+      "manufacturer": "LG",
+      "price": 400,
+      "quantity": 3,
+      "imageUrl": "https://images.unsplash.com/photo-1614624532983-4ce03382d63d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fG1vbml0b3J8ZW58MHx8MHx8fDA%3D",
+      "id": 1742545678901,
+      "category": "Computers"
+    },
+    {
+      "name": "VR Headset",
+      "description": "Virtual reality headset",
+      "manufacturer": "Oculus",
+      "price": 350,
+      "quantity": 4,
+      "imageUrl": "https://images.unsplash.com/photo-1525540810550-5032f5d191b1?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fFZSJTIwaGVhZHNldHxlbnwwfHwwfHx8MA%3D%3D",
+      "id": 1742556789012,
+      "category": "Gaming"
+    },
+    {
+      "id": 1742625647720,
+      "name": "Iphone",
+      "description": "Good Vibes",
+      "manufacturer": "Apple",
+      "price": 1000000,
+      "quantity": 1,
+      "imageUrl": "https://images.unsplash.com/photo-1523206489230-c012c64b2b48?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      "name": "Iphone",
+      "description": "Good Vibes",
+      "manufacturer": "Apple",
+      "price": 50000,
+      "quantity": 1,
+      "imageUrl": "https://images.unsplash.com/photo-1741732311526-093a69d005d9?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwyfHx8ZW58MHx8fHx8",
+      "id": 1743681427419
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+<!-- <footer class="custom-footer bg-dark text-light py-4">
+  <div class="container">
+    <div class="row">
+      
+    
+      <div class="col-md-4">
+        <h5>📦 Products Inventory</h5>
+        <p>Your one-stop solution for managing and tracking your products efficiently.</p>
+      </div>
+
+     
+      <div class="col-md-4">
+        <h5>✍️ We Value Your Feedback</h5>
+        <form (ngSubmit)="onSubmit()" #feedbackForm="ngForm">
+          <div class="mb-2">
+            <input type="email" class="form-control" placeholder="Enter your email" required name="email" [(ngModel)]="email">
+          </div>
+          <div class="mb-2">
+            <textarea class="form-control" rows="2" placeholder="Share your feedback" name="feedback" [(ngModel)]="feedback"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-sm">Submit</button>
+        </form>
+      </div>
+
+     
+      <div class="col-md-4">
+        <h5>📞 Connect With Us</h5>
+        <p>Email: <a href="mailto:support@inventory.com" class="text-light">supportinventory.com</a></p>
+        <p>Phone: <a href="tel:+1234567890" class="text-light">+1 234 567 890</a></p>
+        <div>
+          <a href="#" class="text-light me-2"><i class="fab fa-facebook fa-lg"></i></a>
+          <a href="#" class="text-light me-2"><i class="fab fa-twitter fa-lg"></i></a>
+          <a href="#" class="text-light me-2"><i class="fab fa-instagram fa-lg"></i></a>
+          <a href="#" class="text-light"><i class="fab fa-linkedin fa-lg"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="bg-light">
+
+    <div class="text-center">
+      <p class="mb-0">&copy; 2025 Products Inventory | All Rights Reserved</p>
+    </div>
+
+  </div>
+</footer> -->
+
+<footer class="custom-footer bg-dark text-light py-4">
+  <div class="container">
+    <div class="row">
+      
+      <!-- Products Inventory Info -->
+      <div class="col-md-4 mb-3">
+        <h5>📦 Products Inventory</h5>
+        <p>Your one-stop solution for managing and tracking your products efficiently.</p>
+      </div>
+
+      <!-- Feedback Form -->
+      <div class="col-md-4 mb-3">
+        <h5>✍️ We Value Your Feedback</h5>
+        <form (ngSubmit)="onSubmit()" #feedbackForm="ngForm">
+          <div class="mb-2">
+            <input type="text" class="form-control" placeholder="Enter your name" required name="name" [(ngModel)]="name">
+          </div>
+          <div class="mb-2">
+            <input type="email" class="form-control" placeholder="Enter your email" required name="email" [(ngModel)]="email">
+          </div>
+          <div class="mb-2">
+            <input type="tel" class="form-control" placeholder="Enter your phone" required name="phone" [(ngModel)]="phone">
+          </div>
+          <div class="mb-2">
+            <textarea class="form-control" rows="2" placeholder="Share your feedback" name="feedback" [(ngModel)]="feedback"></textarea>
+          </div>
+          <div class="mb-2">
+            <label>Rate your experience:</label>
+            <select class="form-control" required name="rating" [(ngModel)]="rating">
+              <option value="">Select Rating</option>
+              <option value="1">⭐</option>
+              <option value="2">⭐⭐</option>
+              <option value="3">⭐⭐⭐</option>
+              <option value="4">⭐⭐⭐⭐</option>
+              <option value="5">⭐⭐⭐⭐⭐</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary btn-sm">Submit</button>
+        </form>
+      </div>
+
+      <!-- Contact Information & Social Links -->
+      <div class="col-md-4 mb-3">
+        <h5>📞 Connect With Us</h5>
+        <p>Email: <a href="mailto:support@inventory.com" class="text-light">support@inventory.com</a></p>
+        <p>Phone: <a href="tel:+1234567890" class="text-light">+1 234 567 890</a></p>
+        <div>
+          <a href="#" class="text-light me-2"><i class="fab fa-facebook fa-lg"></i></a>
+          <a href="#" class="text-light me-2"><i class="fab fa-twitter fa-lg"></i></a>
+          <a href="#" class="text-light me-2"><i class="fab fa-instagram fa-lg"></i></a>
+          <a href="#" class="text-light"><i class="fab fa-linkedin fa-lg"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Copyright Section -->
+    <hr class="bg-light">
+    <div class="text-center">
+      <p class="mb-0">&copy; 2025 Products Inventory | All Rights Reserved</p>
+    </div>
+  </div>
+</footer>

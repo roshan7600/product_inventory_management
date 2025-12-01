@@ -1,0 +1,102 @@
+/* General Container Styling */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 30px;
+  }
+  
+  /* Card Styling */
+  .card {
+    background: linear-gradient(135deg, rgb(144, 69, 99), #4a90e2); /* Gradient background */
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 40px;
+    text-align: center;
+    color: #fff; /* White text for contrast */
+    font-family: 'Poppins', sans-serif; /* New font style */
+  }
+  
+  /* Title Styling */
+  h2.text-primary {
+    font-size: 2.5rem;
+    color: #fff; /* White color for title */
+    margin-bottom: 20px;
+    font-family: 'Poppins', sans-serif; /* Applying the same font */
+    font-weight: 600; /* Slightly bold for the title */
+  }
+  
+  /* Description Styling */
+  p.text-muted {
+    font-size: 1.2rem;
+    color: #f1f1f1; /* Lighter gray for description */
+    line-height: 1.8;
+    font-family: 'Open Sans', sans-serif; /* A clean and modern font */
+    font-weight: 400;
+  }
+  
+  /* Features Section */
+  .features {
+    margin-top: 30px;
+  }
+  
+  .features h3.text-dark {
+    font-size: 1.8rem;
+    color: #fff; /* White color for headings */
+    margin-bottom: 15px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+  }
+  
+  .features-list {
+    list-style-type: none;
+    padding-left: 0;
+  }
+  
+  .features-list li {
+    font-size: 1.2rem;
+    color: #f1f1f1; /* Light gray for feature items */
+    margin-bottom: 10px;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 400;
+  }
+  
+  /* Contact Section */
+  .contact {
+    margin-top: 40px;
+  }
+  
+  .contact p {
+    font-size: 1.1rem;
+    color: #f1f1f1;
+    line-height: 1.8;
+    font-family: 'Open Sans', sans-serif;
+  }
+  
+  .contact a.text-info {
+    color: #17a2b8;
+    text-decoration: none;
+  }
+  
+  .contact a.text-info:hover {
+    text-decoration: underline;
+  }
+  
+  /* Responsiveness */
+  @media (max-width: 768px) {
+    .card {
+      padding: 20px;
+    }
+  
+    h2.text-primary {
+      font-size: 2rem;
+    }
+  
+    .features h3.text-dark {
+      font-size: 1.6rem;
+    }
+  
+    .features-list li {
+      font-size: 1rem;
+    }
+  }
+  

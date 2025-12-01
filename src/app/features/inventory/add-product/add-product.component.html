@@ -1,0 +1,184 @@
+<!-- <h2>Add Product</h2>
+<form (ngSubmit)="onAdd(addProductForm)" #addProductForm="ngForm">
+    <div>
+        <label>Name:</label>
+        <input type="text" name="name" ngModel required minlength="3" #name="ngModel" />
+        <div *ngIf="name.invalid && name.touched">
+            <small *ngIf="name.errors?.['required']">Product name is required.</small>
+            <small *ngIf="name.errors?.['minlength']">Name must be at least 3 characters long.</small>
+        </div>
+    </div>
+    <div>
+        <label>Description:</label>
+        <input type="text" name="description" ngModel required #description="ngModel" />
+        <div *ngIf="description.invalid && description.touched">
+            <small *ngIf="description.errors?.['required']">Description is required.</small>
+        </div>
+    </div>
+    <div>
+        <label>Manufacturer:</label>
+        <input type="text" name="manufacturer" ngModel required #manufacturer="ngModel" />
+        <div *ngIf="manufacturer.invalid && manufacturer.touched">
+            <small *ngIf="manufacturer.errors?.['required']">Manufacturer is required.</small>
+        </div>
+    </div>
+    <div>
+        <label>Price:</label>
+        <input type="number" name="price" ngModel required min="0" #price="ngModel" />
+        <div *ngIf="price.invalid && price.touched">
+            <small *ngIf="price.errors?.['required']">Price is required.</small>
+            <small *ngIf="price.errors?.['min']">Price cannot be negative.</small>
+        </div>
+    </div>
+    <div>
+        <label>Quantity:</label>
+        <input type="number" name="quantity" ngModel required min="1" #quantity="ngModel" />
+        <div *ngIf="quantity.invalid && quantity.touched">
+            <small *ngIf="quantity.errors?.['required']">Quantity is required.</small>
+            <small *ngIf="quantity.errors?.['min']">Quantity must be at least 1.</small>
+        </div>
+    </div>
+    <button type="submit" [disabled]="addProductForm.invalid">Add Product</button>
+</form> -->
+
+<!-- Test -->
+<!-- <div class="container mt-5">
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <div class="card shadow-lg">
+          <div class="card-body">
+            <h2 class="text-center text-primary mb-4">Add Product</h2>
+  
+            <form (ngSubmit)="onAdd(addProductForm)" #addProductForm="ngForm">
+              <div class="mb-3">
+                <label class="form-label">Name:</label>
+                <input type="text" class="form-control" name="name" ngModel required minlength="3" #name="ngModel">
+                <div class="text-danger small" *ngIf="name.invalid && name.touched">
+                  <small *ngIf="name.errors?.['required']">Product name is required.</small>
+                  <small *ngIf="name.errors?.['minlength']">Name must be at least 3 characters long.</small>
+                </div>
+              </div>
+  
+              <div class="mb-3">
+                <label class="form-label">Description:</label>
+                <input type="text" class="form-control" name="description" ngModel required #description="ngModel">
+                <div class="text-danger small" *ngIf="description.invalid && description.touched">
+                  <small>Description is required.</small>
+                </div>
+              </div>
+  
+              <div class="mb-3">
+                <label class="form-label">Manufacturer:</label>
+                <input type="text" class="form-control" name="manufacturer" ngModel required #manufacturer="ngModel">
+                <div class="text-danger small" *ngIf="manufacturer.invalid && manufacturer.touched">
+                  <small>Manufacturer is required.</small>
+                </div>
+              </div>
+  
+              <div class="mb-3">
+                <label class="form-label">Price:</label>
+                <input type="number" class="form-control" name="price" ngModel required min="0" #price="ngModel">
+                <div class="text-danger small" *ngIf="price.invalid && price.touched">
+                  <small *ngIf="price.errors?.['required']">Price is required.</small>
+                  <small *ngIf="price.errors?.['min']">Price cannot be negative.</small>
+                </div>
+              </div>
+  
+              <div class="mb-3">
+                <label class="form-label">Quantity:</label>
+                <input type="number" class="form-control" name="quantity" ngModel required min="1" #quantity="ngModel">
+                <div class="text-danger small" *ngIf="quantity.invalid && quantity.touched">
+                  <small *ngIf="quantity.errors?.['required']">Quantity is required.</small>
+                  <small *ngIf="quantity.errors?.['min']">Quantity must be at least 1.</small>
+                </div>
+              </div>
+  
+              <button type="submit" class="btn btn-success w-100" [disabled]="addProductForm.invalid">
+                Add Product
+              </button>
+            </form>
+  
+            <div class="text-center mt-3">
+              <a routerLink="/inventory" class="text-decoration-none">Back to Inventory</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div> -->
+  <div class="container mt-5">
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <div class="card shadow-lg">
+          <div class="card-body">
+            <h2 class="text-center text-primary mb-4">Add Product</h2>
+  
+            <form (ngSubmit)="onAdd(addProductForm)" #addProductForm="ngForm">
+              <div class="mb-3">
+                <label class="form-label">Name:</label>
+                <input type="text" class="form-control" name="name" ngModel required minlength="3" #name="ngModel">
+                <div class="text-danger small" *ngIf="name.invalid && name.touched">
+                  <small *ngIf="name.errors?.['required']">Product name is required.</small>
+                  <small *ngIf="name.errors?.['minlength']">Name must be at least 3 characters long.</small>
+                </div>
+              </div>
+  
+              <div class="mb-3">
+                <label class="form-label">Description:</label>
+                <input type="text" class="form-control" name="description" ngModel required #description="ngModel">
+                <div class="text-danger small" *ngIf="description.invalid && description.touched">
+                  <small>Description is required.</small>
+                </div>
+              </div>
+  
+              <div class="mb-3">
+                <label class="form-label">Manufacturer:</label>
+                <input type="text" class="form-control" name="manufacturer" ngModel required #manufacturer="ngModel">
+                <div class="text-danger small" *ngIf="manufacturer.invalid && manufacturer.touched">
+                  <small>Manufacturer is required.</small>
+                </div>
+              </div>
+  
+              <div class="mb-3">
+                <label class="form-label">Price:</label>
+                <input type="number" class="form-control" name="price" ngModel required min="0" #price="ngModel">
+                <div class="text-danger small" *ngIf="price.invalid && price.touched">
+                  <small *ngIf="price.errors?.['required']">Price is required.</small>
+                  <small *ngIf="price.errors?.['min']">Price cannot be negative.</small>
+                </div>
+              </div>
+  
+              <div class="mb-3">
+                <label class="form-label">Quantity:</label>
+                <input type="number" class="form-control" name="quantity" ngModel required min="1" #quantity="ngModel">
+                <div class="text-danger small" *ngIf="quantity.invalid && quantity.touched">
+                  <small *ngIf="quantity.errors?.['required']">Quantity is required.</small>
+                  <small *ngIf="quantity.errors?.['min']">Quantity must be at least 1.</small>
+                </div>
+              </div>
+  
+              <!-- New Image URL Input Field -->
+              <div class="mb-3">
+                <label class="form-label">Image URL:</label>
+                <input type="text" class="form-control" name="imageUrl" ngModel required #imageUrl="ngModel">
+                <div class="text-danger small" *ngIf="imageUrl.invalid && imageUrl.touched">
+                  <small>Image URL is required.</small>
+                </div>
+              </div>
+  
+              <button type="submit" class="btn btn-success w-100" [disabled]="addProductForm.invalid">
+                Add Product
+              </button>
+            </form>
+  
+            <div class="text-center mt-3">
+              <a routerLink="/inventory" class="text-decoration-none">Back to Inventory</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+
+  

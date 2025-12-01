@@ -1,0 +1,77 @@
+/* .search-container {
+    width: 100%;
+    max-width: 400px;
+    margin: 10px auto;
+}
+
+.form-control {
+    border-radius: 20px;
+    padding: 8px 15px;
+    font-size: 1rem;
+} */
+
+/* Search container styling */
+.search-container {
+    width: 100%;
+    max-width: 400px;
+    margin: 10px auto;
+    text-align: center;
+}
+
+/* Input field styles */
+.search-input {
+    width: 100%;
+    border-radius: 25px;
+    padding: 10px 15px;
+    font-size: 1rem;
+    border: 2px solid #007bff;
+    transition: all 0.3s ease-in-out;
+    background-color: white;
+}
+
+/* Focus effect with glow */
+.search-input:focus {
+    outline: none;
+    border-color: #0056b3;
+    box-shadow: 0px 0px 10px rgba(0, 91, 187, 0.5);
+    animation: pulse 0.8s infinite alternate;
+}
+
+/* Keyframes for glowing effect */
+@keyframes pulse {
+    from {
+        box-shadow: 0px 0px 5px rgba(0, 91, 187, 0.3);
+    }
+    to {
+        box-shadow: 0px 0px 15px rgba(0, 91, 187, 0.6);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .search-container {
+        max-width: 300px;
+    }
+    
+    .search-input {
+        font-size: 0.9rem;
+        padding: 8px 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .search-container {
+        max-width: 250px;
+    }
+    
+    .search-input {
+        font-size: 0.8rem;
+        padding: 6px 10px;
+    }
+}
+.input-group{
+    margin-bottom: 30px;
+}
+.form-select{
+    max-width: 150px;
+}

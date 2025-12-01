@@ -1,0 +1,233 @@
+/* body {
+    background: linear-gradient(to right, #1a1a2e, #16213e);
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+} */
+
+/* Form Wrapper - White Card */
+/* .wrapper {
+    background: #db5dbf;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+    padding: 2px;
+    width: 40%;
+    text-align: center;
+    transition: transform 0.3s ease-in-out;
+}
+
+.wrapper:hover {
+    transform: scale(1.02);
+} */
+
+/* Stylish Heading */
+/* h2 {
+    color: #2a2aba;
+    font-size: 24px;
+    margin-bottom: 15px;
+} */
+
+/* Form Labels */
+/* .form-label {
+    color: #1c1376;
+    font-weight: bold;
+    font-size: 14px;
+    display: block;
+    text-align: left;
+    margin-bottom: 5px;
+} */
+
+/* Form Fields */
+/* .form-control {
+    background: #dedbdf;
+    color: black;
+    border: 2px solid #bdb5c0;
+    padding: 10px;
+    border-radius: 8px;
+    width: 100%;
+    transition: all 0.3s ease-in-out;
+    font-size: 14px;
+} */
+
+/* Input Field on Focus */
+/* .form-control:focus {
+    background: white;
+    border: 2px solid #4aa0b4;
+    box-shadow: 0px 0px 10px rgba(255, 204, 0, 0.8);
+    outline: none;
+    transform: scale(1.02);
+} */
+
+/* Improved Button Design */
+/* .btn-primary {
+    background: linear-gradient(to right, #007bff, #00c3ff);
+    color: white;
+    font-weight: bold;
+    border-radius: 20px;
+    padding: 10px 18px;
+    transition: all 0.3s ease-in-out;
+    font-size: 14px;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(to right, #0056b3, #0096ff);
+    box-shadow: 0px 4px 10px rgba(0, 86, 179, 0.8);
+    transform: scale(1.05);
+} */
+
+/* Smooth Fade-in Animation */
+/* @keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.wrapper {
+    animation: fadeIn 0.8s ease-in-out;
+} */
+
+/* Responsive Adjustments */
+/* @media (max-width: 768px) {
+    .wrapper {
+        width: 80%;
+        padding: 15px;
+    }
+
+    .btn-primary {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+} */
+body {
+    background: linear-gradient(to right, #1a1a2e, #16213e);
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Form Wrapper - Compressed */
+.wrapper {
+    background: #db5dbf;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+    padding: 15px;
+    width: 35%;
+    text-align: center;
+    transition: transform 0.3s ease-in-out;
+}
+
+.wrapper:hover {
+    transform: scale(1.02);
+}
+
+/* Stylish Heading */
+h2 {
+    color: #2a2aba;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+/* Form Labels */
+.form-label {
+    color: #1c1376;
+    font-weight: bold;
+    font-size: 13px;
+    display: block;
+    text-align: left;
+    margin-bottom: 4px;
+}
+
+/* Form Fields */
+.form-control {
+    background: #dedbdf;
+    color: black;
+    border: 2px solid #bdb5c0;
+    padding: 8px;
+    border-radius: 6px;
+    width: 100%;
+    transition: all 0.3s ease-in-out;
+    font-size: 12px;
+}
+
+/* Input Field on Focus */
+.form-control:focus {
+    background: white;
+    border: 2px solid #4aa0b4;
+    box-shadow: 0px 0px 5px rgba(255, 204, 0, 0.8);
+    outline: none;
+    transform: scale(1.01);
+}
+
+/* Improved Button Design */
+.btn-primary {
+    background: linear-gradient(to right, #007bff, #00c3ff);
+    color: white;
+    font-weight: bold;
+    border-radius: 18px;
+    padding: 8px 15px;
+    transition: all 0.3s ease-in-out;
+    font-size: 12px;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(to right, #0056b3, #0096ff);
+    box-shadow: 0px 2px 8px rgba(0, 86, 179, 0.8);
+    transform: scale(1.03);
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.wrapper {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .wrapper {
+        width: 75%;
+        padding: 12px;
+    }
+
+    .btn-primary {
+        font-size: 11px;
+        padding: 6px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+}
+

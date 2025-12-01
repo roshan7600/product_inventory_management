@@ -1,0 +1,302 @@
+/* .navbar {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.nav-link {
+    font-size: 1rem;
+    color: #ffffff;
+}
+
+.nav-link:hover {
+    color: #f8f9fa;
+}
+
+.btn-danger {
+    font-size: 0.9rem;
+    padding: 5px 12px;
+} */
+/* Gradient Navbar Styling */
+.custom-navbar {
+    background: linear-gradient(135deg, #ff7eb3, #ff758c, #ff7eb3, #ff758c);
+    padding: 12px 20px;
+    transition: all 0.3s ease-in-out;
+    border-bottom: 3px solid #fff;
+}
+
+/* Navbar Brand Styling */
+.custom-navbar .navbar-brand {
+    font-size: 1.7rem;
+    font-weight: bold;
+    color: #fff !important;
+    text-shadow: 2px 2px 8px rgba(255, 255, 255, 0.3);
+    transition: color 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.custom-navbar .navbar-brand:hover {
+    color: #ffdd57 !important;
+    transform: scale(1.1);
+}
+
+/* Navbar Links */
+.custom-navbar .nav-link {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: white !important;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: all 0.4s ease-in-out;
+}
+
+/* Navbar Links Hover Effect */
+.custom-navbar .nav-link:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: #ffdd57 !important;
+    transform: scale(1.1);
+}
+
+/* Sign In & Register Button Styling */
+.btn-signin {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-register {
+    background: rgba(255, 255, 255, 0.4);
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-signin:hover, .btn-register:hover {
+    background: rgba(255, 255, 255, 0.6);
+    color: #222 !important;
+    transform: scale(1.05);
+}
+
+/* Logout Button */
+.logout-btn {
+    font-size: 1.1rem;
+    padding: 6px 14px;
+    border-radius: 8px;
+    transition: all 0.3s ease-in-out;
+}
+
+.logout-btn:hover {
+    background-color: #c82333;
+    transform: scale(1.1);
+}
+
+/* Keyframes for Navbar Glow Animation */
+@keyframes navbar-glow {
+    0% {
+        box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.3);
+    }
+    100% {
+        box-shadow: 0px 0px 20px rgba(255, 255, 255, 0.7);
+    }
+}
+
+/* Apply Glow Effect on Hover */
+.custom-navbar:hover {
+    animation: navbar-glow 1s infinite alternate;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .custom-navbar {
+        padding: 10px 15px;
+    }
+
+    .custom-navbar .navbar-brand {
+        font-size: 1.5rem;
+    }
+
+    .custom-navbar .nav-link {
+        font-size: 1rem;
+        padding: 8px 14px;
+    }
+
+    .logout-btn {
+        font-size: 1rem;
+        padding: 5px 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .custom-navbar {
+        padding: 8px 10px;
+    }
+
+    .custom-navbar .navbar-brand {
+        font-size: 1.3rem;
+    }
+
+    .custom-navbar .nav-link {
+        font-size: 0.9rem;
+        padding: 6px 10px;
+    }
+
+    .logout-btn {
+        font-size: 0.9rem;
+        padding: 4px 10px;
+    }
+}
+.location-icon {
+    width: 24px;
+    height: 24px;
+    margin-right: 8px;
+    color: #ff6347; /* Tomato color */
+  }
+
+
+  .btn-location {
+    background-color: #f8f9fa; /* Light background */
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+}
+
+.location-img {
+    width: 20px; /* Adjust size as needed */
+    height: 20px;
+}
+
+.btn{
+    margin : 10px;
+}
+
+
+
+/* Common Button Styling */
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 16px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    transition: all 0.3s ease-in-out;
+    white-space: nowrap;
+}
+
+/* Location Button Styling */
+.btn-location {
+    background-color: #f8f9fa; /* Light background */
+    border: 1px solid #ccc;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Logout Button */
+.logout-btn {
+    background-color: #dc3545;
+    color: white;
+    font-weight: 500;
+}
+
+.logout-btn:hover {
+    background-color: #c82333;
+    transform: scale(1.05);
+}
+
+/* Sign-in & Register Buttons */
+.btn-signin, .btn-register {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-signin:hover, .btn-register:hover {
+    background: rgba(255, 255, 255, 0.6);
+    color: #222 !important;
+    transform: scale(1.05);
+}
+
+/* Location Icon */
+.location-icon {
+    width: 20px;
+    height: 20px;
+}
+
+/* Location Image */
+.location-img {
+    width: 20px;
+    height: 20px;
+}
+
+/* Navbar buttons alignment */
+.navbar-nav .nav-item {
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+}
+
+/* Ensure buttons align properly */
+.navbar-nav .nav-item .btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+#animated-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 24px; /* Adjust spacing */
+    font-size: 21px;
+    font-weight: bold;
+    color: rgb(162, 6, 6);
+    white-space: nowrap; /* Prevents word wrapping */
+  }
+  
+  /* //test */
+  /* Custom Styling for the Modal Background */
+.modal-content {
+    background-color: #ffefba; /* Light Yellow background color for the modal */
+    border-radius: 12px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+/* Change the background when selecting a location */
+.modal-body {
+    background-color: #bbd0d3; /* Bright yellow background for the body */
+    padding: 20px;
+}
+
+/* Highlight the modal when a location is selected */
+.location-item:hover {
+    background-color: #074d4c; /* Orange background for location item hover */
+    cursor: pointer;
+    color: white;
+}
+
+/* Modal Header Styling */
+.modal-header {
+    background-color: #777d43; /* Deep orange color for the header */
+    color: white;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+/* Close Button Style */
+.btn-close {
+    background-color: #fff;
+    border-radius: 50%;
+    border: 1px solid #ff5722;
+    color: #ff5722;
+}
+
+/* Button hover effect for Close Button */
+.btn-close:hover {
+    background-color: #ff5722;
+    color: #fff;
+}

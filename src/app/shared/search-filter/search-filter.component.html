@@ -1,0 +1,16 @@
+<div class="input-group">
+    <!-- Search Input -->
+    <select class="form-select" [(ngModel)]="category" (change)="onSearch()">
+        <option value="">All Categories</option>
+        <option *ngFor="let cat of categories" [value]="cat">{{ cat }}</option>
+      </select>
+    <input
+      type="text"
+      class="form-control"
+      placeholder="Search..."
+      [(ngModel)]="query"
+      (input)="onSearch()"
+    />
+
+  </div>
+  

@@ -1,0 +1,46 @@
+/* Footer Styling */
+.custom-footer {
+    /* position: fixed; */
+    bottom: 0;
+    width: 100%;
+    background: linear-gradient(135deg, #2e4383, #259ffc);
+    color: white;
+    text-align: center;
+    padding: 12px 0;
+    font-size: 14px;
+    font-weight: bold;
+    box-shadow: 0px -2px 10px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease-in-out;
+    animation: footer-glow 3s infinite alternate;
+}
+
+/* Keyframes for Glow Animation */
+@keyframes footer-glow {
+    0% {
+        box-shadow: 0px -2px 10px rgba(255, 255, 255, 0.3);
+    }
+    100% {
+        box-shadow: 0px -2px 20px rgba(255, 255, 255, 0.6);
+    }
+}
+
+/* Hover Effect */
+.custom-footer:hover {
+    background: linear-gradient(135deg, #e4efa5, #f74cfa);
+    transform: scale(1.02);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .custom-footer {
+        font-size: 12px;
+        padding: 10px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .custom-footer {
+        font-size: 10px;
+        padding: 8px 0;
+    }
+}

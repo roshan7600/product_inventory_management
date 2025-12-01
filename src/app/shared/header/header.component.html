@@ -1,0 +1,71 @@
+<nav class="navbar navbar-expand-lg custom-navbar">
+    <div class="container-fluid">
+        <a class="navbar-brand" routerLink="/inventory">🛍️ <span class="brand-text">Products Inventory says Hi!</span></a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <h1 id="animated-text">
+            <span *ngFor="let letter of textArray">{{ letter }}</span>
+          </h1>
+          
+          
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/inventory">📦 Products</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/about">ℹ️ About</a>
+                </li>
+                <li class="nav-item">
+                    <button class="btn btn-location" data-bs-toggle="modal" data-bs-target="#locationModal">
+                        <i class="fas fa-map-marker-alt location-icon"></i> {{ selectedLocation }}
+                        <img class="location-img me-2" src="assets/image.png">
+                    </button>
+                </li>
+                <ng-container *ngIf="!isLoggedIn()">
+                    <li class="nav-item">
+                        <a class="nav-link btn-signin" routerLink="/auth/sign-in">🔑 Sign In</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn-register" routerLink="/auth/register">📝 Register</a>
+                    </li>
+                    <!-- <li class="nav-item">
+                        <button class="goto-cart btn btn-success" (click)="goToCart()">🛒 Go to Cart</button>
+
+                    </li> -->
+                </ng-container>
+                <ng-container *ngIf="isLoggedIn()">
+                    <li class="nav-item">
+                        <button class="btn btn-danger ms-2 logout-btn" (click)="logout()">🚪 Logout</button>
+                    </li>
+                </ng-container>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Location Modal -->
+<div class="modal fade" id="locationModal" tabindex="-1" aria-labelledby="locationModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="locationModalLabel">Select Your Location</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <ul class="list-group">
+                    <li class="list-group-item location-item" *ngFor="let location of locations" (click)="onLocationSelect(location)" data-bs-dismiss="modal">
+                        <i class="fas fa-map-marker-alt location-icon"></i> {{ location }}
+                    </li>
+                </ul>
+                  
+                <button class="btn btn-primary mt-3" (click)="selectRandomLocation()" data-bs-dismiss="modal">Select Random Location</button>
+            </div>
+        </div>
+    </div>
+</div>

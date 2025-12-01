@@ -1,0 +1,46 @@
+
+
+<div class="container mt-8">
+  <div class="text-right mb-3">
+    <div class="heading-tab">
+      <h2>💖💖|🛍️Your One-Stop Shop for Everything|🎁Find It. Love It. Buy It|💳Shop Smart, Save Big|⭐Trusted by Thousands|💖💖</h2>
+      <button class="goto-cart btn btn-success" (click)="goToCart()">🛒 Go to Cart</button>
+
+    </div>
+  </div>
+  <!-- Search Filter Component -->
+  <app-search-filter (search)="onSearch($event)"></app-search-filter>
+
+  <!-- Product Grid -->
+  <div *ngIf="filteredProducts.length > 0; else noProducts" class="row">
+    <div *ngFor="let product of filteredProducts" class="col-md-3 mb-4">
+      <div class="card shadow-sm">
+        <img [src]="product.imageUrl || 'assets/default-product.jpg'" class="card-img-top" alt="{{ product.name }}">
+        <div class="card-body">
+          <h5 class="card-title">{{ product.name }}</h5>
+          <p class="card-text">₹{{ product.price }}</p>
+          <p class="text-muted">{{ product.description }}</p>
+          <div class="d-flex justify-content-between">
+            <button class="btn btn-outline-info btn-sm" (click)="viewProduct(product.id)">View</button>
+            <button class="btn btn-outline-warning btn-sm" (click)="editProduct(product.id)">Edit</button>
+            <button class="btn btn-outline-danger btn-sm" (click)="deleteProduct(product.id)">Delete</button>
+          </div>
+          <button class="btn btn-primary btn-sm mt-2 w-100" (click)="addToCart(product)">➕ Add to Cart</button>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- No Products Message -->
+  <ng-template #noProducts>
+    <div class="alert alert-warning text-center mt-4">
+      ❌ No products found!
+    </div>
+  </ng-template>
+
+  <!-- Add Product Button -->
+  <div class="text-center mt-4">
+    <button class="btn btn-primary" routerLink="/inventory/add-product">➕ Add Product</button>
+  </div>
+</div>

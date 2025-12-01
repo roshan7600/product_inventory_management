@@ -1,0 +1,80 @@
+/* Global Background */
+body {
+    background: linear-gradient(to right, #32589d, #10387d, #06384d);
+    font-family: 'Poppins', sans-serif;
+    color: rgb(119, 76, 116);
+}
+
+/* Card Styling - Glassmorphism */
+.card {
+    background: rgba(127, 116, 116, 0.2);
+    border-radius: 15px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0px 4px 15px rgba(8, 18, 106, 0.3);
+    transition: all 0.4s ease-in-out;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    box-shadow: 0px 6px 20px rgba(255, 255, 255, 0.4);
+}
+
+/* Form Inputs */
+.form-control {
+    background: rgba(255, 255, 255, 0.8); /* Light background */
+    color: black; /* Text color inside input fields */
+    border: 2px solid #007bff; /* Blue border */
+    transition: 0.3s;
+}
+
+.form-control:focus {
+    background: rgba(255, 255, 255, 1);
+    box-shadow: 0px 0px 10px rgba(0, 123, 255, 0.5);
+    border-color: #0056b3;
+}
+
+/* Submit Button */
+.btn-success {
+    background: linear-gradient(to right, #00c6ff, #0072ff);
+    border: none;
+    color: white;
+    font-weight: bold;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0px 0px 10px rgba(135, 87, 35, 0.7);
+}
+
+.btn-success:hover {
+    background: linear-gradient(to right, #0072ff, #00c6ff);
+    box-shadow: 0px 0px 20px rgba(0, 198, 255, 1);
+}
+
+/* Back to Inventory Link */
+a {
+    color: #6e1a89;
+    transition: color 0.3s ease-in-out;
+}
+
+a:hover {
+    color: #710d46;
+    text-decoration: underline;
+}
+
+/* Background of the container with a mixed color */
+.container {
+    background: linear-gradient(to right, #cc8968, #58646c, #6c9394);
+    border-radius: 10px;
+    padding: 20px;
+    padding-bottom: 80px; /* Space above the footer */
+}
+
+/* Footer */
+footer {
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    padding: 15px 0;
+    text-align: center;
+    background: linear-gradient(to right, #66711c, #d76d77, #ffaf7b);
+    color: white;
+    font-weight: bold;
+}
